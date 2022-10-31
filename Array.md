@@ -11,5 +11,5 @@ Arrays.sort: O(n log(n))
 
 add(), get(), size(): O(1)
 
-toArray():
-res.toArray(new int[res.size()][]);
+toArray()
+`res.toArray(new int[res.size()][]);`

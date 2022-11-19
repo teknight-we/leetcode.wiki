@@ -10,6 +10,7 @@ valueOf(): String.valueOf(Integer; char[])
 
 String str = new String(); String str = ""; str += "String";
 
+
 * StringBuilder Methods:
 
 StringBuilder sb = new StringBuilder(); sb.append('ch');

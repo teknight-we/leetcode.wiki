@@ -18,7 +18,9 @@ String str = new String(); String str = ""; str += "String"
 
 StringBuilder sb = new StringBuilder(); sb.append('ch')
 
-stringBuilder.toString()
+sb.reverse()
+
+sb.toString()
 
 sb.setCharAt(index, char)
 

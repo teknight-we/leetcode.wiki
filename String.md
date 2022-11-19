@@ -1,4 +1,4 @@
-String is a sequence of single characters.
+String is a sequence of single characters. String is immutable whereas StringBuilder are mutable classes.
 
 * String Methods:
 

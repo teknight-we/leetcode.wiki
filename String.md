@@ -8,8 +8,9 @@ toCharArray(): char[] ch = str.toCharArray()
 
 valueOf(): String.valueOf(Integer; char[])
 
-String str = new String(); String str = ""; str += "String"
+substring(beginIdx, endIdx); substring(beginIdx)
 
+String str = new String(); String str = ""; str += "String"
 
 * StringBuilder Methods:
 

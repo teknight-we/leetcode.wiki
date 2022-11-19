@@ -1,17 +1,19 @@
-- charAt():
+* String Methods:
 
-str.charAt(index)
+charAt(): str.charAt(index)
 
-- equals():
- 
-str1.equals(str2)
+equals(): str1.equals(str2)
 
-- toCharArray()
+toCharArray(): char[] ch = str.toCharArray()
 
-char[] ch = str.toCharArray()
+valueOf(): String.valueOf(Integer; char[])
 
-- valueOf()
+String str = new String(); String str = ""; str += "String";
 
-String.valueOf(Integer; char[]) 
+* StringBuilder Methods:
+
+StringBuilder sb = new StringBuilder(); sb.append('ch');
+
+stringBuilder.toString()
 
 ![image](https://user-images.githubusercontent.com/57848035/202822843-21f3f936-e3e3-4e88-985d-9d82dbd8f4c4.png)

@@ -12,6 +12,6 @@ Arrays.sort: O(n log(n))
 add(), get(), size(): O(1)
 
 toArray()
-`res.toArray(new int[res.size()][]);`
+`list.toArray(new int[list.size()][]);`
 
 ![image](https://user-images.githubusercontent.com/57848035/200137505-9b4f9094-9f84-44ea-bc0b-88da4548d2e9.png)

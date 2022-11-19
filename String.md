@@ -1,3 +1,5 @@
+String is a sequence of single characters.
+
 * String Methods:
 
 charAt(): str.charAt(index)

@@ -20,6 +20,8 @@ StringBuilder sb = new StringBuilder(); sb.append('ch')
 
 stringBuilder.toString()
 
+sb.setCharAt(index, char)
+
 * char Method:
 
 ch - 'a'; ch - '0'

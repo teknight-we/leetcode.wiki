@@ -9,7 +9,10 @@ Arrays.sort: O(n log(n))
 
 * ArrayList methods: 
 
-add(), get(), size(): O(1)
+add(), get(), size(), set(): O(1)
+
+arraylist.set(int index, E element)
+arraylist.add(int index, E element)
 
 toArray()
 `list.toArray(new int[list.size()][]);`

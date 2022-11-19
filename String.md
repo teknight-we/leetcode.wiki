@@ -1,16 +1,16 @@
-* charAt():
+- charAt():
 
 str.charAt(index)
 
-* equals():
+- equals():
  
 str1.equals(str2)
 
-* toCharArray()
+- toCharArray()
 
 char[] ch = str.toCharArray()
 
-* valueOf()
+- valueOf()
 
 String.valueOf(Integer; char[]) 
 

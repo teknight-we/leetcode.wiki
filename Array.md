@@ -7,6 +7,8 @@ Array is a fixed length data structure whereas ArrayList is a variable length Co
 Arrays.sort: O(n log(n))
 `Arrays.sort(intervals, (a, b) -> (a[0] - b[0]));`
 
+Arrays.fill
+
 * ArrayList methods: 
 
 add(), get(), size(), set(): O(1)

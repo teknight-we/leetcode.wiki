@@ -12,6 +12,8 @@ valueOf(): String.valueOf(Integer; char[])
 
 substring(beginIdx, endIdx); substring(beginIdx)
 
+str.split("")
+
 String str = new String(); String str = ""; str += "String"
 
 * StringBuilder Methods:

@@ -18,4 +18,4 @@ for (Entry<K,V> entry : map.entrySet())
 
 map.keySet(), map.values()
 
-![image](https://user-images.githubusercontent.com/57848035/204075612-0d3296e2-ac47-4fdd-82d3-4b03f1942146.png)
+![image](https://user-images.githubusercontent.com/57848035/204075689-e57a15c3-aa0e-46ca-be67-4da2757bcdb0.png)

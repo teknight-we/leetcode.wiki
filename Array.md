@@ -11,7 +11,7 @@ Arrays.fill
 
 * ArrayList methods: 
 
-add(), get(), size(), set(): O(1)
+add(), get(), size(), set(), contains(), remove(): O(1)
 
 arraylist.set(int index, E element)
 arraylist.add(int index, E element)

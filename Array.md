@@ -15,6 +15,8 @@ Arrays.sort: O(n log(n))
 
 Arrays.fill
 
+Arrays.copyOf(array, array.length); produces a shallow copy
+
 * ArrayList methods: 
 
 add(), get(), size(), set(), contains(), remove(): O(1)
